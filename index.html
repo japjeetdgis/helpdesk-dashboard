@@ -65,7 +65,7 @@ hr{border:none;border-top:1px solid var(--border);margin:32px 0}
 </style></head><body>
 <div class="header"><div class="header-inner">
   <div><div class="eyebrow">Patriot Growth Insurance Services · IT Operations</div><h1>Help Desk <span>Performance</span> Dashboard</h1></div>
-  <div><div class="auto-badge">⚡ Auto-updated · Nov 28, 2026, 08:55 PM ET</div><div class="header-sub">Freshservice · HD Team · All statuses incl. pending · Runs nightly 5PM ET</div></div>
+  <div><div class="auto-badge">⚡ Auto-updated · Nov 29, 2026, 09:31 PM ET</div><div class="header-sub">Freshservice · HD Team · All statuses incl. pending · Runs nightly 5PM ET</div></div>
 </div></div>
 
 <div class="page">
@@ -333,20 +333,20 @@ hr{border:none;border-top:1px solid var(--border);margin:32px 0}
 <hr>
 <div class="footer">
   <span>PGIS IT Operations · HD Team (17000367080) · All statuses · Auto-updated nightly</span>
-  <span>japjeetdgis.github.io/helpdesk-dashboard · Nov 28, 2026, 08:55 PM ET</span>
+  <span>japjeetdgis.github.io/helpdesk-dashboard · Nov 29, 2026, 09:31 PM ET</span>
 </div>
 </div>
 
 <script>
 const wkLabels=["Wk 1\nNov 1–7","Wk 2\nNov 8–14","Wk 3\nNov 15–21","Wk 4\nNov 22–28"],wkBg=["#2B5CE6","#1A7A52","#9B5DE5","#F15BB5"];
-const dayLabels=["Nov 2","Nov 3","Nov 4","Nov 5","Nov 6","Nov 9","Nov 10","Nov 11","Nov 12","Nov 13","Nov 16","Nov 17","Nov 18","Nov 19","Nov 20","Nov 23","Nov 24","Nov 25","Nov 26","Nov 27"];
+const dayLabels=["Nov 2","Nov 3","Nov 4","Nov 5","Nov 6","Nov 9","Nov 10","Nov 11","Nov 12","Nov 13","Nov 16","Nov 17","Nov 18","Nov 19","Nov 20","Nov 23","Nov 24","Nov 25","Nov 26","Nov 27","Nov 30"];
 const mkOpts=(yMin,yMax,sfx)=>({responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:i=>i.raw!=null?' '+i.raw+sfx:' no data'}}},scales:{x:{ticks:{color:'#9B9890',font:{size:10},autoSkip:false,maxRotation:45},grid:{display:false}},y:{min:yMin,max:yMax,ticks:{color:'#9B9890',font:{size:10},callback:v=>v+sfx},grid:{color:'rgba(0,0,0,0.05)'}}}});
 new Chart(document.getElementById('wk_vol'),{type:'bar',data:{labels:wkLabels,datasets:[{data:[276,280,351,168],backgroundColor:wkBg,borderRadius:4,barPercentage:.5}]},options:mkOpts(0,null,'')});
 new Chart(document.getElementById('wk_frt'),{type:'bar',data:{labels:wkLabels,datasets:[{data:[7.1,7.1,4.7,5.8],backgroundColor:wkBg,borderRadius:4,barPercentage:.5}]},options:mkOpts(0,null,'h')});
 new Chart(document.getElementById('wk_ttr'),{type:'bar',data:{labels:wkLabels,datasets:[{data:[68.6,51.1,29.8,6.2],backgroundColor:wkBg,borderRadius:4,barPercentage:.5}]},options:mkOpts(0,null,'h')});
 new Chart(document.getElementById('wk_fr2r'),{type:'bar',data:{labels:wkLabels,datasets:[{data:[61.5,44,25.1,0.5],backgroundColor:wkBg,borderRadius:4,barPercentage:.5}]},options:mkOpts(0,null,'h')});
-new Chart(document.getElementById('slaChart'),{type:'bar',data:{labels:dayLabels,datasets:[{data:[89.7,94.4,90.9,94,91.1,92.3,100,90.9,94.7,97.1,97.6,100,92.8,92.6,92.8,78.8,87.5,94,0,100],backgroundColor:'#2B5CE6',borderRadius:3,barPercentage:.65},{data:dayLabels.map(()=>90),type:'line',borderColor:'#B03A2E',borderWidth:1.5,borderDash:[5,3],pointRadius:0,fill:false}]},options:mkOpts(70,105,'%')});
-new Chart(document.getElementById('frtChart'),{type:'bar',data:{labels:dayLabels,datasets:[{data:[6.6,6.3,5.3,10.2,6.1,4,5.5,8.7,5.6,8.6,3.7,2.5,3,6.2,8,3.4,7.4,8,null,1],backgroundColor:'#2B5CE6',borderRadius:3,barPercentage:.65}]},options:mkOpts(0,null,'h')});
-new Chart(document.getElementById('ttrChart'),{type:'bar',data:{labels:dayLabels,datasets:[{data:[65.1,50,80.5,77.2,74.4,29.7,72.9,62.1,33.2,73.6,26.6,42.6,32.8,22.1,30.2,8.7,3.5,4.3,null,5.2],backgroundColor:'#2B5CE6',borderRadius:3,barPercentage:.65}]},options:mkOpts(0,null,'h')});
-new Chart(document.getElementById('volChart'),{type:'bar',data:{labels:dayLabels,datasets:[{data:[68,54,55,50,45,52,63,11,76,34,82,49,69,68,83,66,48,50,0,2],backgroundColor:'#2B5CE6',borderRadius:3,barPercentage:.65}]},options:mkOpts(0,null,'')});
+new Chart(document.getElementById('slaChart'),{type:'bar',data:{labels:dayLabels,datasets:[{data:[89.7,94.4,90.9,94,91.1,92.3,100,90.9,94.7,97.1,97.6,100,92.8,92.6,92.8,78.8,87.5,94,0,100,0],backgroundColor:'#2B5CE6',borderRadius:3,barPercentage:.65},{data:dayLabels.map(()=>90),type:'line',borderColor:'#B03A2E',borderWidth:1.5,borderDash:[5,3],pointRadius:0,fill:false}]},options:mkOpts(70,105,'%')});
+new Chart(document.getElementById('frtChart'),{type:'bar',data:{labels:dayLabels,datasets:[{data:[6.6,6.3,5.3,10.2,6.1,4,5.5,8.7,5.6,8.6,3.7,2.5,3,6.2,8,3.4,7.4,8,null,1,null],backgroundColor:'#2B5CE6',borderRadius:3,barPercentage:.65}]},options:mkOpts(0,null,'h')});
+new Chart(document.getElementById('ttrChart'),{type:'bar',data:{labels:dayLabels,datasets:[{data:[65.1,50,80.5,77.2,74.4,29.7,72.9,62.1,33.2,73.6,26.6,42.6,32.8,22.1,30.2,8.7,3.5,4.3,null,5.2,null],backgroundColor:'#2B5CE6',borderRadius:3,barPercentage:.65}]},options:mkOpts(0,null,'h')});
+new Chart(document.getElementById('volChart'),{type:'bar',data:{labels:dayLabels,datasets:[{data:[68,54,55,50,45,52,63,11,76,34,82,49,69,68,83,66,48,50,0,2,0],backgroundColor:'#2B5CE6',borderRadius:3,barPercentage:.65}]},options:mkOpts(0,null,'')});
 </script></body></html>
